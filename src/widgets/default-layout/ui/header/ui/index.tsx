@@ -7,21 +7,21 @@ export const Header = () => {
         <img src={BasLogo} alt="bas_logo" className="size-12" />
         <div className="grow" />
         <div className="flex gap-5 text-white font-semibold">
-          <button>
+          <a href="/">
             <span>Главная</span>
-          </button>
-          <button>
+          </a>
+          <a href="/partners">
             <span>Партнеры</span>
-          </button>
-          <button>
+          </a>
+          <a href="/contacts">
             <span>Контакты</span>
-          </button>
-          <button>
+          </a>
+          <a href="/projects">
             <span>Проекты</span>
-          </button>
-          <button>
+          </a>
+          <a href="/about-us">
             <span>О компании</span>
-          </button>
+          </a>
         </div>
       </header>
     </div>

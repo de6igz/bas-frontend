@@ -19,12 +19,16 @@ export default function Home() {
           ]}
         />
       </div>
-      <span className="absolute top-0 left-0 text-white">
-        Строим не просто дома, а качественную жизнь
+      <span className="absolute top-[calc((100svh-110px-65px)/2-8.3svw)] left-[10svw] text-white text-[3svw] font-medium leading-[5svw] w-[50svw]">
+        Строим не просто дома, а{" "}
+        <span className="font-bold text-[4svw]">качественную жизнь</span>
       </span>
-      <button className="absolute top-10 left-0 text-white">
-        <span>Смотреть объекты</span>
-      </button>
+      <a
+        href="/projects"
+        className="absolute top-[calc((100svh-110px-65px)/2+4svw)] left-[10svw] rounded-full bg-white flex h-[3svw] items-center px-[1.5svw]"
+      >
+        <span className="font-bold text-[1svw]">Смотреть объекты</span>
+      </a>
       {/* <div className="relative">
           <ShiftedRectangle
             className="absolute top-0 left-0"
