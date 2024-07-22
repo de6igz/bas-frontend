@@ -5,7 +5,7 @@ import Carousel from "shared/ui/carousel/ui";
 
 export default function Home() {
   return (
-    <div className="-mx-[10svw] relative h-[calc(100svh-110px-65px)]">
+    <div className="-mx-[10svw] relative h-exclude-header-footer">
       <div className="absolute top-0 right-0 w-[100svw] h-full bg-black">
         <Carousel
           className="absolute top-0 right-0 w-[100svw] h-full opacity-50"

@@ -2,7 +2,7 @@ import { Map, Placemark, YMaps } from "react-yandex-maps";
 
 export default function Contacts() {
   return (
-    <div className="flex flex-col h-[calc(100svh-110px-65px)]">
+    <div className="flex flex-col h-exclude-header-footer">
       <div className="min-h-4 h-4" />
       <YMaps>
         <Map

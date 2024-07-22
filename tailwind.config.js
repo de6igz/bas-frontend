@@ -7,6 +7,11 @@ export default {
         "bas-gray": "#323232",
         "bas-orange": "#d89601",
       },
+      height: {
+        header: "65px",
+        footer: "110px",
+        "exclude-header-footer": "calc(100svh - 110px - 65px)",
+      },
     },
   },
   plugins: [],
