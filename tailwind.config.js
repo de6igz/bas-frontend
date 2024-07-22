@@ -8,6 +8,8 @@ export default {
     extend: {
       colors: {
         "bas-gray": "#323232",
+        "bas-white": "#e9ebee",
+        "bas-black": "#16202a",
         "bas-light-gray": "#cacaca",
         "bas-orange": "#d89601",
       },

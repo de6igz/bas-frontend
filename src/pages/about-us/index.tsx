@@ -13,10 +13,10 @@ export default function AboutUs() {
           />
           <div className="h-10" />
           <a
-            className="flex items-center outline outline-[8px] outline-black px-3 w-min h-16 mx-auto rounded-md"
+            className="flex items-center outline outline-[3px] outline-[#16202a] px-3 w-min h-16 mx-auto rounded-md"
             href="/docs"
           >
-            <span className="text-[40px] font-bold">Документы</span>
+            <span className="text-[40px] font-semibold">Документы</span>
           </a>
         </div>
         <div className="flex flex-col">

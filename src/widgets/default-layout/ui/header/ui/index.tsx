@@ -6,21 +6,21 @@ export const Header = () => {
       <header className="z-[100] fixed top-0 left-0 w-[100svw] h-header flex items-center px-6 bg-bas-gray shadow-sm">
         <img src={BasLogo} alt="bas_logo" className="size-12" />
         <div className="grow" />
-        <div className="flex gap-5 text-bas-light-gray font-semibold">
+        <div className="flex gap-5 font-semibold">
           <a href="/">
-            <span>Главная</span>
+            <span className="text-bas-light-gray">Главная</span>
           </a>
           <a href="/partners">
-            <span>Партнеры</span>
+            <span className="text-bas-light-gray">Партнеры</span>
           </a>
           <a href="/contacts">
-            <span>Контакты</span>
+            <span className="text-bas-light-gray">Контакты</span>
           </a>
           <a href="/projects">
-            <span>Проекты</span>
+            <span className="text-bas-light-gray">Проекты</span>
           </a>
           <a href="/about-us">
-            <span>О компании</span>
+            <span className="text-bas-light-gray">О компании</span>
           </a>
         </div>
       </header>

@@ -39,9 +39,9 @@ export default function Contacts() {
           <div className="flex flex-col text-[30px] font-bold">
             <span className="text-bas-orange">+7 (800) 511-06-08</span>
             <span className="text-bas-orange">+7 (812) 389-39-19</span>
-            <span className="text-white">info@sk-bas.ru</span>
+            <span className="text-bas-white">info@sk-bas.ru</span>
           </div>
-          <span className="font-bold max-w-[50%] text-[30px] text-white">
+          <span className="font-bold max-w-[50%] text-[30px] text-bas-white">
             198095 Санкт-Петербург, улица Маршала Говорова, 35к5 офис 171 БЦ
             "Терминал"
           </span>
