@@ -6,21 +6,21 @@ export const Footer = () => {
       <div className="flex items-center gap-2 p-2">
         <img src={BasLogoGray} alt="bas_logo_gray" className="size-14" />
         <div className="flex gap-2 font-thin">
-          <button>
+          <a href="/">
             <span>Главная</span>
-          </button>
-          <button>
+          </a>
+          <a href="/partners">
             <span>Партнеры</span>
-          </button>
-          <button>
+          </a>
+          <a href="/contacts">
             <span>Контакты</span>
-          </button>
-          <button>
+          </a>
+          <a href="/projects">
             <span>Проекты</span>
-          </button>
-          <button>
+          </a>
+          <a href="/about-us">
             <span>О нас</span>
-          </button>
+          </a>
         </div>
       </div>
       <div className="h-[1px] w-full bg-[#F5F5F5]" />
