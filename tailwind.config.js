@@ -5,6 +5,7 @@ export default {
     extend: {
       colors: {
         "bas-gray": "#323232",
+        "bas-orange": "#d89601",
       },
     },
   },
