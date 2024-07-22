@@ -3,7 +3,7 @@ import { Map, Placemark, YMaps } from "react-yandex-maps";
 export default function Contacts() {
   return (
     <div className="flex flex-col h-[calc(100svh-110px-65px)]">
-      <div className="h-4" />
+      <div className="min-h-4 h-4" />
       <YMaps>
         <Map
           className="w-full h-[60svh]"
@@ -30,6 +30,7 @@ export default function Contacts() {
         </Map>
       </YMaps>
       <div className="grow" />
+      <div className="min-h-4 h-4" />
       <div className="flex justify-between">
         <div className="flex flex-col text-[30px] font-bold">
           <span className="text-bas-orange">+7 (800) 511-06-08</span>
@@ -42,7 +43,7 @@ export default function Contacts() {
           "Терминал"
         </span>
       </div>
-      <div className="h-4" />
+      <div className="min-h-4 h-4" />
     </div>
   );
 }
