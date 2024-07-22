@@ -1,6 +1,7 @@
 import { createBrowserRouter } from "react-router-dom";
 import AboutUs from "./about-us";
 import Contacts from "./contacts";
+import Docs from "./docs";
 import Home from "./home";
 import Partners from "./partners";
 
@@ -17,4 +18,5 @@ export const router = createBrowserRouter([
   { path: "/partners", element: <Partners /> },
   { path: "/contacts", element: <Contacts /> },
   { path: "/about-us", element: <AboutUs /> },
+  { path: "/docs", element: <Docs /> },
 ]);
