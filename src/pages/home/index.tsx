@@ -1,6 +1,6 @@
-import Img1 from "shared/assets/images/bas_logo.png";
-import Img2 from "shared/assets/images/bas_logo_grey.png";
-import Temp from "shared/assets/images/temp.jpg";
+import Bas1 from "shared/assets/images/bas1.png";
+import Bas2 from "shared/assets/images/bas2.png";
+import Bas3 from "shared/assets/images/bas3.png";
 import Carousel from "shared/ui/carousel/ui";
 
 export default function Home() {
@@ -10,22 +10,21 @@ export default function Home() {
         <Carousel
           className="absolute top-0 right-0 w-[100svw] h-full opacity-50"
           items={[
-            { image: Temp, alt: "1" },
-            { image: Img1, alt: "1" },
-            { image: Img2, alt: "2" },
-            { image: Img1, alt: "1" },
-            { image: Img1, alt: "1" },
-            { image: Img1, alt: "1" },
+            { image: Bas1, alt: "1" },
+            { image: Bas2, alt: "2" },
+            { image: Bas3, alt: "3" },
           ]}
         />
       </div>
-      <span className="absolute top-[calc((100svh-110px-65px)/2-8.3svw)] left-[10svw] text-white text-[3svw] font-medium leading-[5svw] w-[50svw]">
-        Строим не просто дома, а{" "}
-        <span className="font-bold text-[4svw]">качественную жизнь</span>
-      </span>
+      <div className="absolute top-[calc((100svh-110px-65px)/2-8.3svw)] left-[10svw] backdrop-blur-md w-[48.5svw] pl-[1svw]">
+        <span className="text-white text-[3svw] font-medium leading-[5svw] drop-shadow-lg">
+          Строим не просто дома, а{" "}
+          <span className="font-bold text-[4svw]">качественную жизнь</span>
+        </span>
+      </div>
       <a
         href="/projects"
-        className="absolute top-[calc((100svh-110px-65px)/2+4svw)] left-[10svw] rounded-full bg-white flex h-[3svw] items-center px-[1.5svw]"
+        className="absolute top-[calc((100svh-110px-65px)/2+4svw)] left-[11svw] rounded-full bg-white flex h-[3svw] items-center px-[1.5svw]"
       >
         <span className="font-bold text-[1svw]">Смотреть объекты</span>
       </a>
