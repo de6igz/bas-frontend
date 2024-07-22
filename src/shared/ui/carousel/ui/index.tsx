@@ -78,6 +78,7 @@ const Carousel: React.FC<CarouselProps> = ({
               key={index}
               src={item.image}
               alt={item.alt}
+              loading="lazy"
               className={`w-full flex-shrink-0 snap-center object-cover ${imageClassName}`}
             />
           ))}

@@ -16,6 +16,8 @@ import Img6 from "shared/assets/images/partners/6.png";
 import Img7 from "shared/assets/images/partners/7.png";
 import Img8 from "shared/assets/images/partners/8.png";
 import Img9 from "shared/assets/images/partners/9.png";
+import Video from "shared/assets/video/background.mp4";
+import { BackgroundVideo } from "shared/ui/background-video";
 import { PartnersCard } from "widgets/partners-card";
 
 type Partner = {
@@ -86,6 +88,7 @@ const partners: Partner[] = [
 export default function Partners() {
   return (
     <>
+      <BackgroundVideo src={Video} />
       <div className="h-10" />
       <div className="grid grid-cols-3 gap-10">
         {partners.map((partner, index) => (
