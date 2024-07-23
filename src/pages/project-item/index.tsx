@@ -3,7 +3,6 @@ import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import Carousel from "shared/ui/carousel/ui";
 import { Loading } from "shared/ui/loading";
-import { PlacemarksMap } from "shared/ui/placemarks-map";
 
 export default function ProjectItem() {
   const { id } = useParams();
@@ -50,11 +49,11 @@ export default function ProjectItem() {
           {/* Тут надо отпарсить координаты */}
           {/* Тут надо отпарсить координаты */}
           {/* Тут надо отпарсить координаты */}
-          <PlacemarksMap
+          {/* <PlacemarksMap
             center={[projectsStore.project!.coordinates]}
             zoom={12}
             placemarks={[projectsStore.project!.coordinates]}
-          />
+          /> */}
         </>
       )}
       <div className="h-10" />
