@@ -51,7 +51,7 @@ export default function ProjectItem() {
           {/* Тут надо отпарсить координаты */}
           {/* Тут надо отпарсить координаты */}
           <PlacemarksMap
-            center={[59.8888685, 30.2775523]}
+            center={[projectsStore.project!.coordinates]}
             zoom={12}
             placemarks={[projectsStore.project!.coordinates]}
           />
