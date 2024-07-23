@@ -19,7 +19,7 @@ class PartnersStore {
 
   getPartners = async () => {
     this.setLoading(true);
-    fetchPartners().then((partners): void => {
+    fetchPartners().then((partners) => {
       this.setPartners(partners);
       this.setLoading(false);
     });
