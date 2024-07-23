@@ -1,6 +1,6 @@
-import { Map, Placemark, YMaps } from "react-yandex-maps";
 import Video from "shared/assets/video/background.mp4";
 import { BackgroundVideo } from "shared/ui/background-video";
+import { PlacemarksMap } from "shared/ui/placemarks-map";
 
 export default function Contacts() {
   return (
@@ -8,31 +8,20 @@ export default function Contacts() {
       <BackgroundVideo src={Video} />
       <div className="flex flex-col h-exclude-header-footer">
         <div className="min-h-4 h-4" />
-        <YMaps>
-          <Map
-            className="w-full h-[60svh]"
-            defaultState={{ center: [59.8888685, 30.2775523], zoom: 11 }}
-          >
-            <Placemark
-              geometry={[59.889038, 30.278274]}
-              properties={{
-                iconContent: "Центральный офис, улица Маршала Говорова, 35",
-              }}
-              options={{
-                preset: "islands#blueStretchyIcon",
-              }}
-            />
-            <Placemark
-              geometry={[59.844678, 30.299662]}
-              properties={{
-                iconContent: "ЖК Сенат, Кубинская улица, 76к6литО",
-              }}
-              options={{
-                preset: "islands#blueStretchyIcon",
-              }}
-            />
-          </Map>
-        </YMaps>
+        <PlacemarksMap
+          center={[59.8888685, 30.2775523]}
+          zoom={11}
+          placemarks={[
+            {
+              coords: [59.889038, 30.278274],
+              content: "Центральный офис, улица Маршала Говорова, 35",
+            },
+            {
+              coords: [59.844678, 30.299662],
+              content: "ЖК Сенат, Кубинская улица, 76к6литО",
+            },
+          ]}
+        />
         <div className="grow" />
         <div className="min-h-4 h-4" />
         <div className="flex justify-between">
