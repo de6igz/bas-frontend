@@ -15,7 +15,7 @@ export default function ProjectItem() {
 
   return (
     <>
-      <div className="h-10" />
+      <div className="h-4" />
       <div className="flex justify-center">
         <Carousel className="w-[60svw] h-[30svw] bg-black" items={[]} />
       </div>
