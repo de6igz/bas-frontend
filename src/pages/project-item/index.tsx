@@ -20,7 +20,7 @@ export default function ProjectItem() {
         <Carousel className="w-[60svw] h-[30svw] bg-black" items={[]} />
       </div>
       <div className="flex flex-col">
-        <span className="text-[72px] font-semibold">Сенат</span>
+        <span className="text-[72px] font-semibold h-[96px]">Сенат</span>
         <span className="text-[28px]">ООО "Сэтл Строй"</span>
         <span className="text-[24px] font-medium">О проекте</span>
         <span>
