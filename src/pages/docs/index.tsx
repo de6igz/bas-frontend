@@ -11,12 +11,14 @@ const Docs = observer(() => {
 
   return (
     <div className="flex flex-col">
-      <span className="text-[72px] font-light">Документы</span>
+      <span className="text-[72px] max-md:text-[40px] font-light">
+        Документы
+      </span>
       <div className="h-4" />
       {docsStore.loading ? (
         <Loading className="size-[70px] self-center" color="#16202a" />
       ) : (
-        <div className="grid grid-cols-4 gap-[4svw]">
+        <div className="grid grid-cols-4 max-md:grid-cols-1 gap-[4svw]">
           {docsStore.docs.map((el, index) => {
             return (
               <DocImg
