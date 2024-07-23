@@ -18,7 +18,7 @@ const Partners = observer(() => {
       {partnersStore.loading ? (
         <Loading className="size-[70px] self-center" />
       ) : (
-        <div className="grid grid-cols-3 gap-10">
+        <div className="grid grid-cols-3 max-md:grid-cols-1 gap-10">
           {partnersStore.partners.map((partner, index) => (
             <PartnersCard
               key={index}

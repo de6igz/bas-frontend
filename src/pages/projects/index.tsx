@@ -18,17 +18,19 @@ const Projects = observer(() => {
       {projectsStore.loading ? (
         <Loading className="size-[70px] self-center" />
       ) : (
-        projectsStore.projects.map((project) => {
-          return (
-            <ProjectsCard
-              key={project.id}
-              id={project.id}
-              image={project.url}
-              name={project.name}
-              status={project.status}
-            />
-          );
-        })
+        <div className="grid grid-cols-3 max-md:grid-cols-1 gap-[4svw]">
+          {projectsStore.projects.map((project) => {
+            return (
+              <ProjectsCard
+                key={project.id}
+                id={project.id}
+                image={project.url}
+                name={project.name}
+                status={project.status}
+              />
+            );
+          })}
+        </div>
       )}
 
       <div className="h-10" />
