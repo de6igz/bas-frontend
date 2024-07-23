@@ -8,19 +8,29 @@ export const Header = () => {
         <div className="grow" />
         <div className="flex gap-5 font-semibold">
           <a href="/">
-            <span className="text-bas-light-gray">Главная</span>
+            <span className="text-bas-light-gray hover:text-bas-white">
+              Главная
+            </span>
           </a>
           <a href="/partners">
-            <span className="text-bas-light-gray">Партнеры</span>
+            <span className="text-bas-light-gray hover:text-bas-white">
+              Партнеры
+            </span>
           </a>
           <a href="/contacts">
-            <span className="text-bas-light-gray">Контакты</span>
+            <span className="text-bas-light-gray hover:text-bas-white">
+              Контакты
+            </span>
           </a>
           <a href="/projects">
-            <span className="text-bas-light-gray">Проекты</span>
+            <span className="text-bas-light-gray hover:text-bas-white">
+              Проекты
+            </span>
           </a>
           <a href="/about-us">
-            <span className="text-bas-light-gray">О компании</span>
+            <span className="text-bas-light-gray hover:text-bas-white">
+              О компании
+            </span>
           </a>
         </div>
       </header>
