@@ -16,19 +16,21 @@ export default function Home() {
           ]}
         />
       </div>
-      <div className="absolute top-[calc((100svh-110px-65px)/2-8.3svw)] left-[10svw] backdrop-blur-md w-[48.5svw] pl-[1svw]">
-        <span className="text-bas-white text-[3svw] font-medium leading-[5svw] drop-shadow-lg">
+      <div className="absolute top-[calc((100svh-110px-65px)/2-8.3svw)] left-[10svw] backdrop-blur-md w-[48.5svw] max-md:w-[80svw] pl-[1svw]">
+        <span className="text-bas-white text-[3svw] max-md:text-[5svw] font-medium leading-[5svw] max-md:leading-[7svw] drop-shadow-lg">
           Строим не просто дома, а{" "}
-          <span className="font-bold text-[4svw] text-bas-white">
+          <span className="font-bold text-[4svw] max-md:text-[6svw] text-bas-white">
             качественную жизнь
           </span>
         </span>
       </div>
       <a
         href="/projects"
-        className="absolute top-[calc((100svh-110px-65px)/2+4svw)] left-[11svw] rounded-full bg-bas-white flex h-[3svw] items-center px-[1.5svw]"
+        className="absolute top-[calc((100svh-110px-65px)/2+4svw)] max-md:top-[calc((100svh-110px-65px)/2+10svw)] left-[11svw] rounded-full bg-bas-white flex h-[3svw] max-md:h-[8svw] items-center px-[1.5svw] max-md:px-[3svw]"
       >
-        <span className="font-bold text-[1svw]">Смотреть объекты</span>
+        <span className="font-bold text-[1svw] max-md:text-[3svw]">
+          Смотреть объекты
+        </span>
       </a>
       {/* <div className="relative">
           <ShiftedRectangle
