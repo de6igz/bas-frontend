@@ -5,7 +5,7 @@ export const Footer = () => {
     <footer className="bg-bas-gray flex flex-col max-w-[100svw] items-center h-footer">
       <div className="flex items-center gap-2 p-2">
         <img src={BasLogoGray} alt="bas_logo_gray" className="size-14" />
-        <div className="flex gap-2 font-thin">
+        <div className="flex gap-2 font-thin flex-wrap">
           <a href="/">
             <span className="text-bas-white">Главная</span>
           </a>
