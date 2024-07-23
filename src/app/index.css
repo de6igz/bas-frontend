@@ -10,7 +10,7 @@
     }
 
     span {
-        @apply text-bas-black
+        @apply text-bas-black whitespace-pre-wrap
     }
 }
 
