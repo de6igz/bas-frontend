@@ -16,7 +16,7 @@ export default {
       height: {
         header: "65px",
         footer: "110px",
-        "exclude-header-footer": "calc(100svh - 110px - 65px)",
+        "exclude-header": "calc(100svh - 65px)",
       },
     },
   },

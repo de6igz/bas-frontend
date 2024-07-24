@@ -2,7 +2,7 @@ import BasLogoGray from "shared/assets/images/bas_logo_grey.png";
 
 export const Footer = () => {
   return (
-    <footer className="bg-bas-gray flex flex-col max-w-[100svw] items-center h-footer">
+    <footer className="bg-bas-gray flex flex-col max-w-full items-center h-footer">
       <div className="flex items-center gap-2 p-2">
         <img src={BasLogoGray} alt="bas_logo_gray" className="size-14" />
         <div className="flex gap-2 font-thin flex-wrap">

@@ -6,12 +6,14 @@ type PlacemarkType = {
 };
 
 interface PlacemarksMapProps {
+  className?: string;
   center: number[];
   zoom: number;
   placemarks: PlacemarkType[];
 }
 
 export const PlacemarksMap: React.FC<PlacemarksMapProps> = ({
+  className = "",
   center = [59.8888685, 30.2775523],
   zoom = 11,
   placemarks = [],
@@ -19,7 +21,7 @@ export const PlacemarksMap: React.FC<PlacemarksMapProps> = ({
   return (
     <YMaps>
       <Map
-        className="w-full h-[60svh]"
+        className={`w-full h-[60svh] ${className}`}
         defaultState={{ center: center, zoom: zoom }}
       >
         {placemarks.map((el, index) => {

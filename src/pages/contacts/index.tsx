@@ -6,9 +6,10 @@ export default function Contacts() {
   return (
     <>
       <BackgroundVideo src={Video} />
-      <div className="flex flex-col h-exclude-header-footer">
+      <div className="flex flex-col h-exclude-header">
         <div className="min-h-4 h-4" />
         <PlacemarksMap
+          className="h-[70svh]"
           center={[59.8888685, 30.2775523]}
           zoom={11}
           placemarks={[
@@ -23,7 +24,7 @@ export default function Contacts() {
           ]}
         />
         <div className="grow" />
-        <div className="min-h-4 h-4" />
+        <div className="min-h-[48px] h-[48px]" />
         <div className="flex max-md:flex-col justify-between gap-10">
           <div className="flex flex-col text-[30px] font-bold">
             <span className="text-bas-orange">+7 (800) 511-06-08</span>
@@ -35,7 +36,7 @@ export default function Contacts() {
             "Терминал"
           </span>
         </div>
-        <div className="min-h-4 h-4" />
+        <div className="min-h-[48px] h-[48px]" />
       </div>
     </>
   );

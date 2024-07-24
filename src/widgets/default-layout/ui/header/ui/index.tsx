@@ -3,8 +3,8 @@ import { Menu } from "shared/ui/menu";
 
 export const Header = () => {
   return (
-    <div className="h-[65px]">
-      <header className="z-[100] fixed top-0 left-0 w-[100svw] h-header flex items-center px-6 bg-bas-gray shadow-sm">
+    <header className="h-[65px] w-full">
+      <div className="z-[100] fixed top-0 left-0 w-full h-header flex items-center px-6 bg-bas-gray shadow-sm">
         <img src={BasLogo} alt="bas_logo" className="size-12" />
         <div className="grow" />
         <Menu className="md:hidden" />
@@ -35,7 +35,7 @@ export const Header = () => {
             </span>
           </a>
         </div>
-      </header>
-    </div>
+      </div>
+    </header>
   );
 };
