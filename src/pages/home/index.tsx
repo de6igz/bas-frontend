@@ -26,7 +26,7 @@ export default function Home() {
       </div>
       <a
         href="/projects"
-        className="absolute top-[calc((100svh-65px)/2+4svw)] max-md:top-[calc((100svh-110px-65px)/2+10svw)] left-[11svw] rounded-full bg-bas-white flex h-[3svw] max-md:h-[8svw] items-center px-[1.5svw] max-md:px-[3svw]"
+        className="absolute top-[calc((100svh-65px)/2+4svw)] max-md:top-[calc((100svh-65px)/2+10svw)] left-[11svw] rounded-full bg-bas-white flex h-[3svw] max-md:h-[8svw] items-center px-[1.5svw] max-md:px-[3svw]"
       >
         <span className="font-bold text-[1svw] max-md:text-[3svw]">
           Смотреть объекты
