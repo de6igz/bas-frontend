@@ -15,8 +15,8 @@ export type ProjectType = {
   short_name: string;
   developer_name: string;
   body: string;
-  pictures: string[];
-  coordinates: string;
+  pictures: { url: string }[];
+  coordinates: { latitude: number; longitude: number };
 };
 
 type ProjectResponse = ProjectType;
