@@ -24,7 +24,7 @@ const ProjectItem = observer(() => {
             <div className="flex justify-center">
               <div className="bg-bas-gray">
                 <Carousel
-                  className="w-[60svw] h-[30svw]"
+                  className="w-[60svw] max-md:w-full h-[30svw] max-md:h-[50svw]"
                   items={projectsStore.project.pictures.map(
                     (picture, index) => {
                       return { image: picture.url, alt: index.toString() };

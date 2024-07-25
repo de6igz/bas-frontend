@@ -13,6 +13,7 @@ interface CarouselProps {
   containerClassName?: string;
   imageClassName?: string;
   buttonClassName?: string;
+  clickableFullscreen?: boolean;
 }
 
 const Carousel: React.FC<CarouselProps> = ({
@@ -21,6 +22,7 @@ const Carousel: React.FC<CarouselProps> = ({
   containerClassName = "",
   imageClassName = "",
   buttonClassName = "",
+  clickableFullscreen = false,
 }) => {
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const carouselRef = useRef<HTMLDivElement>(null);
@@ -63,7 +65,7 @@ const Carousel: React.FC<CarouselProps> = ({
   }, [nextSlide, prevSlide]);
 
   return (
-    <div className={className}>
+    <button className={className}>
       <div className={"relative w-full max-h-screen h-full"}>
         <div
           ref={carouselRef}
@@ -100,7 +102,7 @@ const Carousel: React.FC<CarouselProps> = ({
           <ChevronRight className="w-6 h-6" />
         </button>
       </div>
-    </div>
+    </button>
   );
 };
 
