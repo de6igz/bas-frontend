@@ -2,7 +2,7 @@ import { projectsStore } from "entities/projects/model";
 import { observer } from "mobx-react-lite";
 import { useEffect } from "react";
 import { useParams } from "react-router-dom";
-import Carousel from "shared/ui/carousel/ui";
+import CarouselFullscreen from "shared/ui/carousel-fullscreen/ui";
 import { Loading } from "shared/ui/loading";
 import { PlacemarksMap } from "shared/ui/placemarks-map";
 
@@ -23,7 +23,7 @@ const ProjectItem = observer(() => {
           <>
             <div className="flex justify-center">
               <div className="bg-bas-gray">
-                <Carousel
+                <CarouselFullscreen
                   className="w-[60svw] max-md:w-full h-[30svw] max-md:h-[50svw]"
                   items={projectsStore.project.pictures.map(
                     (picture, index) => {
