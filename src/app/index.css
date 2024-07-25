@@ -12,6 +12,10 @@
     span {
         @apply text-bas-black whitespace-pre-wrap
     }
+
+    h6 {
+        @apply text-bas-black text-[26px] font-medium
+    }
 }
 
 @layer utilities {

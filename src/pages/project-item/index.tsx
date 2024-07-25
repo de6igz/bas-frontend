@@ -42,7 +42,9 @@ const ProjectItem = observer(() => {
               </span>
               <span className="text-[24px] font-medium">О проекте</span>
               <div className="h-4" />
-              <span>{projectsStore.project.body}</span>
+              <span
+                dangerouslySetInnerHTML={{ __html: projectsStore.project.body }}
+              />
             </div>
             <div className="h-4" />
             <PlacemarksMap
