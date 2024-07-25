@@ -27,7 +27,6 @@ const ProjectItem = observer(() => {
                   className="w-[60svw] h-[30svw]"
                   items={projectsStore.project.pictures.map(
                     (picture, index) => {
-                      // return { image: picture, alt: picture };
                       return { image: picture.url, alt: index.toString() };
                     }
                   )}
@@ -35,10 +34,10 @@ const ProjectItem = observer(() => {
               </div>
             </div>
             <div className="flex flex-col">
-              <span className="text-[72px] font-semibold h-[96px]">
+              <span className="text-[72px] font-semibold max-md:text-[36px]">
                 {projectsStore.project.short_name}
               </span>
-              <span className="text-[28px]">
+              <span className="text-[28px] max-md:text-[20px]">
                 {projectsStore.project.developer_name}
               </span>
               <span className="text-[24px] font-medium">О проекте</span>
