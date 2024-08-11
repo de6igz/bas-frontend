@@ -1,4 +1,4 @@
-import BasBuild from "shared/assets/images/bas_build.png";
+import BasBuild from "shared/assets/images/bas_build.jpg";
 
 export default function AboutUs() {
   return (
