@@ -25,7 +25,7 @@ export const Footer = () => {
       </div>
       <div className="h-[1px] w-full bg-[#F5F5F5]" />
       <span className="font-light py-2 text-sm text-bas-white">
-        © 2024 CК «БАС». Все права защищены.
+        © 2025 CК «БАС». Все права защищены.
       </span>
     </footer>
   );
